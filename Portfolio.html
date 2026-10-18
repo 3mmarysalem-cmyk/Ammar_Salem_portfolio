@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ammar Salem — Performance Media Buyer</title>
+<meta name="description" content="Performance Media Buyer with 5+ years across Meta, TikTok, Google, LinkedIn & Snapchat Ads. EGP 13M in 3 months, 47x ROAS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--card:#161616;--line:#262626;--gold:#d4a62a;--gold2:#f0cf73;--text:#f2f2f2;--muted:#9a9a9a;
+--serif:'Noto Serif',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+section{padding:90px 0;border-top:1px solid var(--line)}
+.eyebrow{color:var(--gold);font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;font-weight:600;margin-bottom:10px}
+h2{font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:34px;line-height:1.2}
+h3{font-family:var(--serif);font-size:1.15rem}
+p{color:#d0d0d0}
+.gold{color:var(--gold)}
+nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(10,10,10,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-family:var(--serif);font-weight:700;letter-spacing:.08em}
+.logo span{color:var(--gold)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:.82rem;color:var(--muted)}
+nav ul a:hover{color:var(--gold)}
+.btn{display:inline-block;border:1px solid var(--gold);color:var(--gold2);padding:12px 26px;font-size:.85rem;font-weight:600;transition:.25s}
+.btn:hover,.btn.solid{background:var(--gold);color:#000}
+.btn.solid:hover{background:var(--gold2)}
+#hero{min-height:100vh;display:flex;align-items:center;border:0;padding-top:110px;
+background:radial-gradient(700px 400px at 85% 20%,rgba(212,166,42,.12),transparent 70%)}
+#hero h1{font-family:var(--serif);font-size:clamp(3rem,9vw,6rem);line-height:1.05;margin:8px 0 18px}
+#hero .by{color:var(--muted);font-size:.9rem}
+#hero .name{font-family:var(--serif);color:var(--gold2);font-size:1.6rem;font-weight:700;margin-bottom:34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:44px;align-items:start}
+.about p+p{margin-top:18px}
+.stats{display:grid;gap:16px}
+.stat{background:var(--card);border:1px solid var(--line);padding:22px 26px}
+.stat b{display:block;font-family:var(--serif);color:var(--gold);font-size:2rem}
+.stat small{color:var(--muted)}
+.quote{font-family:var(--serif);font-size:clamp(1.3rem,3vw,1.9rem);color:var(--gold2);border-left:3px solid var(--gold);padding-left:22px;margin:30px 0 22px}
+.route{color:var(--muted);letter-spacing:.2em;font-size:.78rem}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);padding:26px;transition:.25s}
+.card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.card p{font-size:.9rem;margin-top:8px}
+.tag{display:inline-block;font-size:.7rem;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.tl{border-left:1px solid var(--line);margin-left:6px}
+.tl .item{position:relative;padding:0 0 30px 28px}
+.tl .item::before{content:"";position:absolute;left:-6px;top:8px;width:11px;height:11px;background:var(--gold);border-radius:50%}
+.tl .date{color:var(--gold);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.tl p{font-size:.9rem}
+.sub{margin:44px 0 20px;color:var(--muted);font-size:.85rem;letter-spacing:.2em;text-transform:uppercase}
+.proj{padding:34px 28px}
+.proj .big{font-family:var(--serif);font-size:2.2rem;color:var(--gold);margin-bottom:6px}
+.proj .btn{margin-top:26px;padding:10px 18px;font-size:.78rem}
+.case{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.shot{aspect-ratio:16/9;background:#0e0e0e;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:#444;font-size:.8rem;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.case .body{padding:22px 24px 26px}
+.case .body b{color:var(--gold2);font-weight:600}
+.case .body p{font-size:.88rem;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:99;padding:20px;cursor:zoom-out}
+#lb img{max-width:100%;max-height:100%}
+#contact{text-align:center}
+#contact h2{font-size:clamp(2.2rem,6vw,3.6rem)}
+.info{color:var(--muted);margin-bottom:28px}
+.links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:46px}
+footer{padding:26px 0;text-align:center;color:var(--muted);font-size:.75rem;letter-spacing:.2em;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:800px){
+nav ul{display:none}
+.about,.g3,.g2{grid-template-columns:1fr}
+section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#hero" class="logo">AMMAR <span>SALEM</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#cases">Campaigns</a></li>
+    </ul>
+    <a href="#contact" class="btn" style="padding:8px 18px">Let's Talk</a>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="wrap">
+    <div class="eyebrow">Performance Media Buyer</div>
+    <h1>Portfolio</h1>
+    <div class="by">Presented By</div>
+    <div class="name">Ammar Salem</div>
+    <div class="cta">
+      <a href="#projects" class="btn solid">View Results</a>
+      <a href="https://wa.me/201116290728" class="btn" target="_blank" rel="noopener">WhatsApp Me</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow">Introduction</div>
+    <h2>About Me</h2>
+    <div class="about">
+      <div class="rv">
+        <p>Media Buyer with 5+ years of hands-on experience in digital marketing and paid advertising across Meta, TikTok, Google, LinkedIn, and Snapchat Ads. I've helped e-commerce and lead-generation brands across Egypt and Saudi Arabia scale from zero to multi-million-pound revenue through structured testing, data analysis, and full-funnel strategy.</p>
+        <p>Among my results: building a watch e-commerce brand from scratch to EGP 13M in sales within 3 months, and driving a 47x ROAS campaign for a Saudi-market client. My approach is deeply data-driven — relying on performance metrics, audience insights, and creative testing to make informed decisions and unlock new growth.</p>
+      </div>
+      <div class="stats rv">
+        <div class="stat"><b>5+</b><small>Years Experience</small></div>
+        <div class="stat"><b>EGP 13M</b><small>Sales in 3 Months</small></div>
+        <div class="stat"><b>47x</b><small>ROAS Delivered</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="vision">
+  <div class="wrap rv">
+    <div class="eyebrow">Vision</div>
+    <h2>Where I'm Headed</h2>
+    <p style="max-width:760px">My goal is to grow beyond running campaigns into becoming a strategic growth partner for the brands I work with — building scalable acquisition systems, improving customer lifetime value, and helping businesses expand confidently into new markets like Saudi Arabia and the wider GCC.</p>
+    <p style="max-width:760px;margin-top:16px">I'm committed to staying ahead in performance marketing: continuously testing new platforms, automation tools, and data techniques, so the growth I deliver keeps compounding long after the first wins.</p>
+    <div class="quote">Strategic growth partner, not just a campaign runner.</div>
+    <div class="route">EGYPT &nbsp;→&nbsp; SAUDI ARABIA &nbsp;→&nbsp; GCC</div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow">Capabilities</div>
+    <h2>Personal Skills</h2>
+    <div class="grid g3">
+      <div class="card rv"><h3>Paid Media Buying</h3><p>Meta, TikTok, Google, LinkedIn & Snapchat Ads</p></div>
+      <div class="card rv"><h3>Conversion Tracking</h3><p>Pixel/CAPI Setup, GA4, A/B Testing & CRO</p></div>
+      <div class="card rv"><h3>Performance Reporting</h3><p>Budget Optimization — Excel, Data Studio, Performance Max</p></div>
+    </div>
+
+    <div class="sub">Education</div>
+    <div class="grid g2">
+      <div class="card rv"><span class="tag">Academic Background</span><h3>Minufiya University</h3><p>Bachelor of Business Administration (BBA), Faculty of Commerce — Business Administration Department (Marketing Major)</p></div>
+      <div class="card rv"><span class="tag">Courses</span><h3>Performance Media Buying</h3><p>Ahmed Sobhi Course · P-Shift Course · E-Gulf Course</p><p style="margin-top:12px"><b class="gold">Digital Marketing Specialization</b><br>AmCham Egypt — Marketing Professional</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow">Career Path</div>
+    <h2>Work Experience</h2>
+    <div class="tl">
+      <div class="item rv"><div class="date">Since Feb 2026</div><h3>Media Buyer — Milyar</h3><p>Managing paid media across platforms — budget, targeting, and reporting.</p></div>
+      <div class="item rv"><div class="date">Since Mar 2025</div><h3>Media Buyer — Mashurah Business Solutions, Saudi Arabia</h3><p>Managing remote paid campaigns for Saudi clients — optimization and reporting.</p></div>
+      <div class="item rv"><div class="date">Since Dec 2024</div><h3>Media Buyer — Accor Egypt Real Estate Consulting</h3><p>Running Meta and TikTok campaigns plus market research to support the sales pipeline.</p></div>
+      <div class="item rv"><div class="date">Since Sep 2022</div><h3>Junior Media Buyer — Beehive Marketing Agency, Menoufia</h3><p>Managing and optimizing Meta and TikTok campaigns for multiple client accounts.</p></div>
+      <div class="item rv"><div class="date">Since May 2019</div><h3>Social Media Specialist — Mention Marketing Agency</h3><p>Managing social content and early paid campaigns — the foundation for media buying.</p></div>
+    </div>
+    <div class="sub">Internships</div>
+    <div class="grid g2">
+      <div class="card rv"><span class="tag">Jul 2022</span><h3>Internship Trainee — Faisal Islamic Bank (FIB)</h3><p>Training placement — corporate operations and professionalism in a regulated environment.</p></div>
+      <div class="card rv"><span class="tag">Aug 2021</span><h3>Internship Trainee — GASTEC</h3><p>The Egyptian International Gas Technology — first-hand exposure to company operations and workplace conduct.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow">Track Record</div>
+    <h2>Professional Projects</h2>
+    <div class="grid g3">
+      <div class="card proj rv"><div class="big">EGP 13M</div><p>Watch Brand — in 3 Months</p><a class="btn" href="https://www.facebook.com/share/1DYDzVLzSt/" target="_blank" rel="noopener">Full Case Study</a></div>
+      <div class="card proj rv"><div class="big">47x ROAS</div><p>Saudi Market — SAR 7.7M Sales</p><a class="btn" href="https://web.facebook.com/share/p/1FURMu7KAE/" target="_blank" rel="noopener">Full Case Study</a></div>
+      <div class="card proj rv"><div class="big">EGP 2.28M</div><p>Sportswear Brand — in 90 Days</p><a class="btn" href="https://web.facebook.com/share/p/1EEMq8LFS9/" target="_blank" rel="noopener">Full Case Study</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <div class="eyebrow">Campaign Data</div>
+    <h2>Inside the Accounts</h2>
+    <div class="grid g2" id="caseGrid"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Let's Connect</div>
+    <h2>Thank You Very Much!</h2>
+    <p class="info">Performance Media Buyer | Digital Marketing Team Leader<br>6th October City, Giza, Egypt</p>
+    <div class="links">
+      <a class="btn solid" href="https://wa.me/201116290728" target="_blank" rel="noopener">WhatsApp · 01116290728</a>
+      <a class="btn" href="mailto:3mmarysalem@gmail.com">3mmarysalem@gmail.com</a>
+    </div>
+    <div class="quote" style="display:inline-block;text-align:left;max-width:640px">Treat every ad budget as a high-yield investment, not an expense.</div>
+  </div>
+</section>
+
+<footer>PERFORMANCE &nbsp;•&nbsp; STRATEGY &nbsp;•&nbsp; GROWTH</footer>
+
+<div id="lb"><img alt=""></div>
+
+<script>
+const cases=[
+ {tag:"Fragrances & Perfumes",t:"Weekly Breakdown",img:"images/perfumes.jpg",
+  c:"Dozens of competing scent SKUs made gut-feel budget calls risky.",
+  s:"A weekly CTR/CPC/ROAS comparison across every ad set to separate real winners from early spikes.",
+  r:"Budget redirected to top-performing scent lines within days.",
+  k:"Disciplined weekly reviews turn a crowded catalog into a lean, profitable rotation."},
+ {tag:"Personal Care & Skincare",t:"Creative Testing",img:"images/skincare.jpg",
+  c:"Skincare shoppers scroll past generic beauty ads in seconds, so a weak hook meant wasted spend.",
+  s:"A structured multi-creative testing cycle comparing hooks, formats, and audiences before committing real budget.",
+  r:"Only proven combinations moved into scaling, cutting spend on underperforming creatives.",
+  k:"Rigorous testing protects the ad account from expensive guesswork."},
+ {tag:"Home & Living",t:"Ads Manager — Campaign View",img:"images/home.jpg",
+  c:"A catalog with dozens of active SKUs made it easy to lose track of which products were profitable.",
+  s:"Live monitoring inside Meta Ads Manager across every active ad set, spend and pacing checked continuously.",
+  r:"Underperforming SKUs paused fast, keeping budget concentrated on bestsellers.",
+  k:"Hands-on daily management keeps a large catalog profitable at scale."},
+ {tag:"Footwear & Youth Fashion",t:"Account View — Scaling Phase",img:"images/footwear.jpg",
+  c:"A younger audience lives on TikTok, but scaling too fast risked burning budget on the wrong creative.",
+  s:"Account-level tracking during the scaling phase to decide exactly where to push budget next.",
+  r:"Budget moved toward proven campaigns in real time instead of waiting for weekly reports.",
+  k:"Platform-native scaling decisions separate fast growth from fast losses."},
+ {tag:"E-Commerce — Saudi Market",t:"Analytics — Daily Trends",img:"images/saudi.jpg",
+  p:"Daily trend tracking across every key metric for the Saudi-market account — the same discipline behind the 47x ROAS result. Catching shifts early meant reacting before they could affect the SAR 7.7M in sales, not after."},
+ {tag:"Luxury Watches — Stage 1",t:"Order Tracker — Sales Snapshot",img:"images/watch1.jpg",
+  p:"A daily sales snapshot used to monitor order volume and momentum from the very first weeks, on the way to EGP 13M in sales within 3 months."},
+ {tag:"Sportswear & Apparel",t:"Sales Tracker — Order Trends",img:"images/sportswear.jpg",
+  p:"Order trends tracked to identify exactly which days and creatives drove the strongest conversions — the discipline behind EGP 2.28M in 90 days."},
+ {tag:"Luxury Watches — Stage 2",t:"Revenue Data — Trend Overview",img:"images/watch2.jpg",
+  p:"As the campaign scaled, revenue and order trends were tracked continuously to confirm the growth was consistent, not a one-week spike — over EGP 8.8M in cumulative revenue."},
+ {tag:"Luxury Watches — Stage 3",t:"On Mobile — On-the-Go",img:"images/watch3.jpg",
+  p:"Checking order performance directly from mobile kept momentum monitored around the clock, supporting the climb toward EGP 13M in total sales."},
+ {tag:"Local Cosmetics & Skincare",t:"GA4 Analytics",img:"images/cosmetics.jpg",
+  c:"The brand needed clearer visibility into who was actually buying, not just how much was spent.",
+  s:"Rebuilding tracking around GA4 and broadening audience targeting based on real user behavior.",
+  r:"91.6K total users, 3.2K new users, and EGP 93.3K in tracked revenue for the period.",
+  k:"Better tracking is what makes deliberate audience expansion possible."}
+];
+const grid=document.getElementById('caseGrid');
+cases.forEach(x=>{
+  const body=x.p?`<p>${x.p}</p>`:
+   `<p><b>Challenge:</b> ${x.c}</p><p><b>Strategy:</b> ${x.s}</p><p><b>Result:</b> ${x.r}</p><p><b>Takeaway:</b> ${x.k}</p>`;
+  const el=document.createElement('article');
+  el.className='card case rv';
+  el.innerHTML=`<div class="shot"><img src="${x.img}" alt="${x.t}" loading="lazy" onerror="this.parentNode.textContent='Screenshot — ${x.img}'"></div>
+  <div class="body"><span class="tag">${x.tag}</span><h3>${x.t}</h3>${body}</div>`;
+  grid.appendChild(el);
+});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{
+  if(e.target.matches('.shot img')){lbi.src=e.target.src;lb.style.display='flex'}
+  else if(lb.contains(e.target)||e.target===lb){lb.style.display='none'}
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
