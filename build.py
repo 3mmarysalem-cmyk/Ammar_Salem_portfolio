@@ -59,7 +59,7 @@ EN = dict(
              edu_title="Education & training",
              edu=[("Minufiya University", "Bachelor of Business Administration, Faculty of Commerce — Marketing major."),
                   ("AmCham Egypt", "Digital Marketing Specialization (Marketing Professional). Performance media buying courses with Ahmed Sobhi, P-Shift and E-Gulf. Internships at Faisal Islamic Bank (2022) and GASTEC (2021).")]),
-    cases_title=dict(num="03", label="Case studies", title="Four accounts, four outcomes",
+    cases_title=dict(num="03", label="Case studies", title="Five accounts, five outcomes",
                      lead="Every number below comes from an account I worked in. Industries only — no client names."),
     cases=[
         dict(num="01", industry="E-commerce · Watches & accessories", market="Egypt",
@@ -109,6 +109,25 @@ EN = dict(
              result="For the reported period: 91.6K total users, 3.2K new users and EGP 93.3K in tracked revenue — and a picture of the account that could actually be acted on.",
              takeaway="Better tracking is what makes deliberate audience expansion possible.",
              shots=[("/images/cosmetics.jpg", "GA4 — users, new users and tracked revenue")]),
+        dict(num="05", industry="E-commerce · Cosmetics", market="Egypt",
+             title="From 40 units a month to EGP 341K in one month",
+             role="Media buyer — account and tracking",
+             kpis=[("EGP 610,452", "tracked sales, Mar–Dec 2026"), ("940", "orders"),
+                   ("341,774", "best month — April")],
+             challenge="An Egyptian cosmetics brand starting from zero: around 40 units a month, after more than one agency had already tried. The product was not the problem. The account was spending without knowing who was buying or where the orders came from.",
+             approach=["Tracking first: purchase events and order values fixed in GA4 and checked before any budget went up.",
+                       "The account split into prospecting and retargeting, each ad set testing one idea so it was clear which one worked.",
+                       "Targeting widened on the behaviour of people who actually bought, not on guesses.",
+                       "Creatives published in small batches — whatever held its numbers took the budget.",
+                       "Daily review instead of weekly, so a bad day was corrected the next morning.",
+                       "Orders arriving in messages turned into real orders instead of ending in a question."],
+             result="The account moved from 40 units a month to EGP 341,774 in tracked sales in April, its strongest month: 515 orders at roughly EGP 664 per order. Over the whole period it tracked EGP 610,452 from 940 orders and 24,530 site users, with about 75% of sales coming from paid social. A large share of orders came through messages, so the GA4 figure is the floor, not the whole picture.",
+             takeaway="Tracking before spend: an account that does not know who is buying turns every pound of budget into a guess. And once it grows, the ceiling moves to the creative, not the targeting.",
+             table=[("March 2026, from 9 March", "EGP 248,253", "397"),
+                    ("April 2026", "EGP 341,774", "515"),
+                    ("May 2026", "EGP 20,425", "28"),
+                    ("Total, 9 Mar – 14 Dec 2026", "EGP 610,452", "940")],
+             shots=[]),
     ],
     gallery=dict(num="04", label="Evidence", title="Inside the accounts",
                  lead="Ten screenshots straight from Ads Manager and GA4. Click any one to open it full size.",
@@ -209,7 +228,7 @@ AR = dict(
              edu_title="التعليم والتدريب",
              edu=[("جامعة المنوفية", "بكالوريوس إدارة أعمال، كلية التجارة — شعبة تسويق."),
                   ("AmCham Egypt", "دبلومة Digital Marketing (Marketing Professional). كورسات Performance Media Buying مع أحمد صبحي وP-Shift وE-Gulf. تدريب صيفي في بنك فيصل الإسلامي (2022) وGASTEC (2021).")]),
-    cases_title=dict(num="03", label="دراسات حالة", title="4 أكونتات، 4 نتايج",
+    cases_title=dict(num="03", label="دراسات حالة", title="5 أكونتات، 5 نتايج",
                      lead="كل رقم تحت جاي من أكونت شغلت فيه فعلًا. القطاع بس — من غير أسماء عملاء."),
     cases=[
         dict(num="01", industry="E-commerce · ساعات وإكسسوارات", market="مصر",
@@ -259,6 +278,25 @@ AR = dict(
              result="في الفترة المتسجلة: 91.6 ألف مستخدم إجمالي، 3.2 ألف مستخدم جديد، و93.3 ألف جنيه إيراد متسجل — وصورة واضحة للأكونت تقدر تتصرف عليها.",
              takeaway="الـTracking الأحسن هو اللي بيخلي التوسع في الجمهور قرار مش مغامرة.",
              shots=[("/images/cosmetics.jpg", "GA4 — المستخدمين، الجداد، والإيراد المتسجل")]),
+        dict(num="05", industry="E-commerce · كوزماتيكس", market="مصر",
+             title="من 40 قطعة في الشهر لـ 341,774 جنيه في شهر واحد",
+             role="Media buyer — الأكونت والتراكينج",
+             kpis=[("610,452 جنيه", "مبيعات متسجلة، مارس–ديسمبر 2026"), ("940", "أوردر"),
+                   ("341,774", "أحسن شهر — أبريل")],
+             challenge="براند كوزماتيكس مصري بدأ من الصفر: حوالي 40 قطعة في الشهر، بعد ما أكتر من شركة تسويق جربت قبله. المشكلة ما كانتش في المنتج. الأكونت كان بيصرف من غير ما يعرف مين بيشتري ولا الأوردر جاي منين.",
+             approach=["التراكينج الأول: أحداث الشراء وقيمة الأوردر اتظبطوا على GA4 واتأكدت منهم قبل ما أزود أي ميزانية.",
+                       "قسّمت الأكونت: كامبين للـprospecting وكامبين للـretargeting، وكل ad set بيختبر فكرة واحدة عشان يبان أنهي فكرة شغالة.",
+                       "وسّعت الاستهداف على سلوك الناس اللي اشترت فعلًا، مش على تخمين.",
+                       "الكرييتف بيتنشر في باتشات صغيرة، واللي بيثبت أرقامه هو اللي بياخد الميزانية.",
+                       "مراجعة يومية بدل الأسبوعية، عشان اليوم الوحش يتصلح تاني يوم.",
+                       "الأوردرات اللي جاية في الرسايل اتظبطت عشان الرسالة تتحول لأوردر مش تسأل وتقفل."],
+             result="الأكونت طلع من 40 قطعة في الشهر لـ 341,774 جنيه مبيعات متسجلة في أبريل، أقوى شهر: 515 أوردر بمتوسط حوالي 664 جنيه للأوردر. وعلى الفترة كلها الأكونت سجّل 610,452 جنيه من 940 أوردر و24,530 مستخدم على الموقع، وحوالي 75% من المبيعات جاية من Paid Social. وجزء كبير من الأوردرات كان جاي في الرسايل، فاللي على GA4 ده الحد الأدنى مش الحقيقة كلها.",
+             takeaway="التراكينج قبل الصرف: الأكونت اللي مش عارف مين بيشتري منه، أي ميزانية بتحطها فيه بتبقى تخمين. ولما الأكونت كبر، السقف بقى في الكرييتف مش في الاستهداف.",
+             table=[("مارس 2026، من 9 مارس", "248,253 جنيه", "397"),
+                    ("أبريل 2026", "341,774 جنيه", "515"),
+                    ("مايو 2026", "20,425 جنيه", "28"),
+                    ("الإجمالي، 9 مارس – 14 ديسمبر 2026", "610,452 جنيه", "940")],
+             shots=[]),
     ],
     gallery=dict(num="04", label="الدليل", title="من جوه الأكونتات",
                  lead="10 سكرين شوتس من Ads Manager وGA4 من غير تعديل. اضغط على أي واحدة تفتح بحجمها الكامل.",
@@ -312,7 +350,7 @@ FONTS_EN = ("https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@40
 FONTS_AR = ("https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap")
 
 
-_LAT = re.compile(r"[A-Za-z0-9][A-Za-z0-9&+%/\.\-·:_]*(?:[ ][A-Za-z0-9][A-Za-z0-9&+%/\.\-·:_]*)*")
+_LAT = re.compile(r"[A-Za-z0-9][A-Za-z0-9&+%/\.\-·:_,]*(?:[ ][A-Za-z0-9][A-Za-z0-9&+%/\.\-·:_,]*)*")
 _LANG = "en"
 
 
@@ -375,6 +413,14 @@ def build(c):
             f'<figure class="shot"><img src="{src}" alt="{esc(c["img_alt_prefix"] + cap)}" loading="lazy" decoding="async">'
             f'<span class="zoom">+</span><figcaption>{T(cap)}</figcaption></figure>'
             for src, cap in cs["shots"])
+        tbl = ""
+        if cs.get("table"):
+            th = TH[c["lang"]]
+            rows = "\n".join(f'<tr><td>{T(a)}</td><td>{T(b)}</td><td>{T(d)}</td></tr>' for a, b, d in cs["table"])
+            tbl = (f'<div class="case-table"><div class="case-table-h">{T(TABLE_CAP[c["lang"]])}</div>'
+                   f'<table><thead><tr><th>{T(th[0])}</th><th>{T(th[1])}</th><th>{T(th[2])}</th></tr></thead>'
+                   f'<tbody>{rows}</tbody></table></div>')
+        shots_html = f'<div class="case-shots{shot_cls}">{shots}</div>' if cs["shots"] else ""
         cases.append(f'''
       <article class="case rv" id="case-{cs["num"]}">
         <div class="case-meta">
@@ -387,10 +433,10 @@ def build(c):
         <div class="case-body">
           <div class="block"><h4>{T(BLOCK_CHALLENGE[c["lang"]])}</h4><p>{T(cs["challenge"])}</p></div>
           <div class="block"><h4>{T(BLOCK_APPROACH[c["lang"]])}</h4><ul>{bullets}</ul></div>
-          <div class="block"><h4>{T(BLOCK_RESULT[c["lang"]])}</h4><p>{T(cs["result"])}</p></div>
+          <div class="block"><h4>{T(BLOCK_RESULT[c["lang"]])}</h4><p>{T(cs["result"])}</p>{tbl}</div>
           <div class="takeaway">{T(cs["takeaway"])}</div>
         </div>
-        <div class="case-shots{shot_cls}">{shots}</div>
+        {shots_html}
       </article>''')
 
     gal = "\n".join(
@@ -494,20 +540,22 @@ def build(c):
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap hero-in">
-      <div>
+      <div class="hero-copy">
         <span class="eyebrow">{T(c["hero"]["eyebrow"])}</span>
         <h1>{T(c["hero"]["h1a"])}<span class="out">{T(c["hero"]["h1b"])}</span></h1>
         <div class="role">{T(c["hero"]["role"])}</div>
+      </div>
+      <div class="hero-side">
+        <div class="portrait">{photo}</div>
+        <div class="badge"><span class="dot"></span>{T(c["hero"]["badge"])}</div>
+      </div>
+      <div class="hero-body">
         <p class="lead">{T(c["hero"]["lead"])}</p>
         <div class="hero-cta">
           <a class="btn solid" href="#cases">{T(c["hero"]["b1"])} <span class="ar">→</span></a>
           <a class="btn" href="{WA}" target="_blank" rel="noopener">{T(c["hero"]["b2"])}</a>
           <a class="btn" href="{c["cv"]}" download>{T(c["hero"]["b3"])}</a>
         </div>
-      </div>
-      <div class="hero-side">
-        <div class="portrait">{photo}</div>
-        <div class="badge"><span class="dot"></span>{T(c["hero"]["badge"])}</div>
       </div>
     </div>
     <div class="wrap">
@@ -639,6 +687,8 @@ def build(c):
 BLOCK_CHALLENGE = {"en": "The challenge", "ar": "التحدي"}
 BLOCK_APPROACH = {"en": "What I did", "ar": "اللي عملته"}
 BLOCK_RESULT = {"en": "The result", "ar": "النتيجة"}
+TABLE_CAP = {"en": "Tracked sales by month — Google Analytics 4", "ar": "المبيعات المتسجلة بالشهر — Google Analytics 4"}
+TH = {"en": ("Month", "Tracked sales", "Orders"), "ar": ("الشهر", "مبيعات متسجلة", "أوردرات")}
 SKIP = {"en": "Skip to content", "ar": "تخطي للمحتوى"}
 NAME_TOP = {"en": "Ammar Salem", "ar": "عمار سالم"}
 PH_NAME = {"en": "Ammar Salem", "ar": "عمار سالم"}
